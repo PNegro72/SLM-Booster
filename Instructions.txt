@@ -1,0 +1,19 @@
+#Instalen uv y direnv en WSL si no lo tienen
+mkdir slm_resources
+cd slm_resources/
+uv init
+uv sync
+.\.venv\Scripts\activate.ps1
+uv add openai azure-identity python-dotenv
+uv sync
+code .
+ 
+#Verifiquen la instalación del Jupyter extension de vs code
+copien el .envrc que aquí adjunto... Ojo que les di acceso a un modelo real de un proyecto de inversión de Resources, úsenlo con precaución si hace falta, entiendo que no va a hacer mucha falta, pero avísenme si necesitan consumir más allá de algunas cuantas preguntas.
+Confio en ustedes que no saquen la key que les paso por fuera de este grupo de 11 personas.
+
+direnv allow
+ 
+Elijan el kernel del jupyter en el entorno uv, esperen un ratito que tarda en reconocer las dependencias y córranlo.
+ 
+Debieran ver:
